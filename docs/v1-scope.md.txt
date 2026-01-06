@@ -1,0 +1,83 @@
+========================================================
+10. CORE USER WORKFLOWS (V1 MUST HAVE)
+========================================================
+
+--------------------------------------------------------
+10.1 CREATION MODE
+--------------------------------------------------------
+
+Clinician can:
+1) Select Organization
+2) Select or create Student
+3) Create Session (may exist without immediate note)
+4) Enter factual data
+5) Add interpretation
+6) Review structured note
+7) See STOP/WARN feedback
+8) Finalize explicitly
+
+Draft behavior:
+- Drafts auto-save
+- Drafts are visible ONLY to the author
+- Drafts are never considered complete
+- Drafts persist until finalized or manually discarded
+
+--------------------------------------------------------
+10.2 REFERENCE MODE
+--------------------------------------------------------
+
+Read-only environment for:
+- Safe examples
+- Explanation of wording
+- Documentation standards
+
+No writing to live notes.
+No auto-copy.
+
+========================================================
+11. REQUIRED FEATURES — V1 (MUST BUILD)
+========================================================
+
+- Structured SOAP / progress notes
+- Draft state management
+- Session without immediate note support
+- Group session documentation
+- Daily data tracking
+- Accuracy and frequency metrics
+- Caseload-based student lists
+- Reliable autosave with failure feedback
+- Explicit finalization flow
+- Version history for all notes
+- Additive corrections
+- Supervisor review / co-sign (read-only + approval)
+- Export for external review (PDF or equivalent)
+- Audit trail for all actions
+- Role-based access via policies
+- STOP / WARN enforcement
+
+========================================================
+13. EXPLICITLY OUT OF SCOPE (DO NOT BUILD)
+========================================================
+
+- One-click AI notes
+- AI-authored facts
+- AI diagnosis or goals
+- Billing / insurance systems
+- Telehealth
+- Payments
+- Gamification
+- Marketing tools
+- Template marketplaces
+- Heavy EMR integrations
+- Deep district customization (early)
+
+========================================================
+21. DEFINITION OF DONE — V1
+========================================================
+
+V1 is COMPLETE when:
+- A clinician can safely create, review, finalize, correct, and export notes
+- History and audits are reconstructable
+- STOP/WARN works reliably
+- No forbidden behavior exists
+- The system feels SAFE, not flashy

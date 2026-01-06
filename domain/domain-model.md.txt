@@ -1,0 +1,21 @@
+This document defines the minimum allowed domain entities. No additional entities may be introduced without product approval.
+
+9. DOMAIN MODEL (MINIMUM V1 — LOCKED)
+========================================================
+
+Required entities:
+- Organization
+- Clinician
+- Student
+- Session
+- Note
+- NoteVersion
+- FactualDataRecord
+- FactualCorrectionRecord
+- InterpretationRecord
+- FinalizationRecord
+- StructureTemplate
+- StructureVersion
+- AuditEvent
+- Policy
+- PolicyAssignment

@@ -1,0 +1,118 @@
+========================================================
+1. PRODUCT PURPOSE (LOCKED)
+========================================================
+
+This product is a PROFESSIONAL SAFETY SYSTEM for
+Speech-Language Pathologists (SLPs).
+
+It exists to help clinicians:
+- Write structured, review-safe documentation
+- Preserve professional judgment
+- Survive audits, disputes, and long-term review
+- Feel calm and protected when documenting
+
+This product is NOT:
+- An AI writer
+- A note generator
+- A medical EMR
+- A billing or insurance system
+- A content or template marketplace
+
+========================================================
+2. CORE GUARANTEES (NON-NEGOTIABLE)
+========================================================
+
+Every output must be:
+- Explainable
+- Editable
+- Defensible
+
+The system must:
+- Never invent facts
+- Never silently change history
+- Never blur fact and interpretation
+- Never finalize without explicit human consent
+- Stop or warn instead of guessing
+
+========================================================
+4. RESPONSIBILITY MODEL (LOCKED)
+========================================================
+
+Factual Layer:
+- Responsible party: HUMAN CLINICIAN
+
+Interpretive Layer:
+- Responsible party: HUMAN CLINICIAN
+
+Narrative / Structural Layer:
+- Responsible party: SYSTEM
+
+No shared responsibility.
+No ambiguity.
+
+========================================================
+7. FINALITY & CONSENT (LOCKED)
+========================================================
+
+Saving ≠ Final
+Auto-save ≠ Final
+System output ≠ Final
+
+A note is FINAL only when:
+- Clinician reviews the entire record
+- Clinician performs explicit confirmation
+- System records a FinalizationRecord
+
+After finalization:
+- No silent edits
+- No AI modification
+- New versions require new confirmation
+
+========================================================
+8. FAILURE BOUNDARIES (LOCKED)
+========================================================
+
+STOP when:
+- Required facts missing
+- Finalization without consent
+- Structural rules violated
+- Irreversible action attempted without confirmation
+
+WARN when:
+- Language is risky
+- Consistency issues detected
+- Optional data missing
+
+Never:
+- Guess
+- Hide uncertainty
+- Optimize speed over safety
+
+========================================================
+20. FORBIDDEN ENTITIES (PERMANENT BAN)
+========================================================
+
+- Autonomous AI Agent
+- AutoFinalizedNote
+- SystemAuthoredFact
+- MutableFactualRecord
+- SilentCorrection
+- ImplicitApproval
+- UnversionedStructure
+- UndocumentedSystemDecision
+
+========================================================
+FINAL DIRECTIVE
+========================================================
+
+If a feature:
+- Reduces human control
+- Blurs responsibility
+- Changes history
+- Hides uncertainty
+- Optimizes convenience over trust
+
+IT MUST BE REJECTED OR REDESIGNED.
+
+THIS PLAN IS FINAL.
+BUILD EXACTLY THIS.
